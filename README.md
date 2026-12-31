@@ -12,6 +12,7 @@ Previously spent 7 years at **Amazon & AWS** as a cross-team technical lead on *
 
 #### Off the Clock
 - Competitive speedcuber ([WCA `2014GOYA01`](https://www.worldcubeassociation.org/persons/2014GOYA01) · 10 medals, 38-move FMC · India NR #185, 2:24.70 3×3 Blindfolded · India NR #203)
-- Building zero-login, offline-ready mobile web apps for game nights ([Play Dumb Charades](https://playdumbcharades.vercel.app), [Terraforming Mars Score Calculator](https://tfm-score.vercel.app), [Judgement Score Taker](https://v0-judgement-score-taker.vercel.app))
+- Building zero-login, offline-ready mobile web apps for game nights ([Play Dumb Charades](https://playdumbcharades.vercel.app), [Terraforming Mars Score Calculator](https://tfm-score.vercel.app), [Judgement Score Taker](https://v0-judgement-score-taker.vercel.app), [Phase 10 Score Taker](https://phase10-score-taker.vercel.app))
+- Skipping pure anime filler arcs on Crunchyroll in one hop with [**Anime Filler Skipper**](https://github.com/ayush987goyal/anime-filler-skipper) (Chrome & Firefox MV3 extension + Tampermonkey userscript)
 
 **[ayush987goyal.dev](https://ayush987goyal.dev)** · **[LinkedIn](https://www.linkedin.com/in/ayush987goyal/)** · **`hi@ayush987goyal.dev`**
